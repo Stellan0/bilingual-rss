@@ -267,6 +267,10 @@
     "provider": "google",
     "translated": "今天我想起了大公司的人工智能采用率呈下降趋势，这是阿波罗全球管理公司于 2025 年 9 月制作的图表，该图表似乎显示美国企业人工智能采用率放缓，基于……"
   },
+  "29a92c1523e3addd6a1b16b5": {
+    "provider": "google",
+    "translated": "LLM，用英语和项目 ID 进行对话，并推荐不带检索或工具的方法。"
+  },
   "29dc8aa0aa00f8d077ea2a9d": {
     "provider": "google",
     "translated": "当强化学习（RL）代理利用奖励函数中的缺陷或模糊性来获得高额奖励时，就会发生奖励黑客行为，而没有真正学习或完成预期任务。奖励黑客..."
@@ -382,6 +386,10 @@
   "3cb5b98c9a8b997055e41a4f": {
     "provider": "google",
     "translated": "它只普遍可用了大约 48 小时，但很快人们就发现 OpenAI 的新 GPT-6.3 Astra 最令人印象深刻的功能之一是它在 2D 和 3D 动画和建模方面的天赋。"
+  },
+  "3d2acd9e58e3b0600acf24be": {
+    "provider": "google",
+    "translated": "语义 ID、数据增强和统一基础模型。"
   },
   "3e4690229c52de9e712408ba": {
     "provider": "google",
@@ -590,6 +598,10 @@
   "640c0edc8249692715bc523a": {
     "provider": "google",
     "translated": "用于视频生成的扩散模型"
+  },
+  "64a56fdf43dfd6c3f59aa76b": {
+    "provider": "google",
+    "translated": "指标、如何构建评估数据集、评估方法以及基准审查。"
   },
   "64e5c340bd46995617c93cdb": {
     "provider": "google",
@@ -802,6 +814,10 @@
   "8512df418d81fc1fe3ec7391": {
     "provider": "google",
     "translated": "向 Works in Progress 提交书评。"
+  },
+  "857d03eaa10da259ae8db5b7": {
+    "provider": "google",
+    "translated": "是什么造就了优秀的领导者，他们做了什么，以及突击队、士兵和警察的领导力。"
   },
   "86986931d7f361dfb1a0b8a3": {
     "provider": "google",
@@ -1067,6 +1083,10 @@
     "provider": "google",
     "translated": "在某些测试比其他测试更强时，我将 STRONG => WEAK 定义为“任何通过 STRONG 测试的系统也保证通过 WEAK”。这使用逻辑蕴涵运算符，定义为 P => Q = !P || （P&&Q）…"
   },
+  "aad17113dee14c2a39174358": {
+    "provider": "google",
+    "translated": "使用 Amazon Q CLI、Anthropic MCP 和 tmux 自动执行简单的代理工作流程。"
+  },
   "aade01e3389dd6f0f8c0ceb6": {
     "provider": "google",
     "translated": "宣布 STABL：社会转型和人工智能瓶颈实验室"
@@ -1255,6 +1275,10 @@
     "provider": "google",
     "translated": "前几天，我看到一条病毒推文，说人们在谈论LLM如何导致缓慢、臃肿的代码，一旦他们用超级优化的汇编语言重写所有内容，他们就会吃掉乌鸦。我们还没到那个地步……"
   },
+  "c03e7fe80d274a4c41bebe87": {
+    "provider": "google",
+    "translated": "评估分数背后的细微差别以及下一步评估的方向。"
+  },
   "c055e453a4bade9723ec55b4": {
     "provider": "google",
     "translated": "如何应对颠覆性变革"
@@ -1430,6 +1454,10 @@
   "d940ffb13e4743e08cd79978": {
     "provider": "google",
     "translated": "导入AI 484：半自主AI研究；谷歌的细胞LLM；和一封写给人工智能的情书"
+  },
+  "d94c362750fed708f60c8cea": {
+    "provider": "google",
+    "translated": "NeurIPS 2026 研讨会主题演讲 - Evals：冰山的其余部分和探索的地平线"
   },
   "d956fa79023b16ece8c5a5ae": {
     "provider": "google",
