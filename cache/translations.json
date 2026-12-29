@@ -359,6 +359,10 @@
     "provider": "google",
     "translated": "护城河是如何建造的"
   },
+  "397851e448822fcfbcc7aa7a": {
+    "provider": "google",
+    "translated": "环保主义者与克劳德一起守则"
+  },
   "3a4c1bdf19b98ef41e1ffdc9": {
     "provider": "google",
     "translated": "神经正切核背后的一些数学知识"
@@ -623,6 +627,10 @@
     "provider": "google",
     "translated": "播客 #19"
   },
+  "65bbea27cee32315182b3478": {
+    "provider": "google",
+    "translated": "2026 年互连回顾"
+  },
   "6607007ee2281ea33148a627": {
     "provider": "google",
     "translated": "人工智能作为常规技术对失控事件的看法"
@@ -722,6 +730,10 @@
   "756a615a528288c495762277": {
     "provider": "google",
     "translated": "数学永远改变的一年"
+  },
+  "75849f166a6d00a79a781fa9": {
+    "provider": "google",
+    "translated": "四年来每周都在写关于人工智能的文章。"
   },
   "777a62127a37f2e2cc5fc45d": {
     "provider": "google",
@@ -1007,6 +1019,10 @@
     "provider": "google",
     "translated": "许多采用数据网格和数据产品的组织面临着共同的挑战。他们的任务可能是从头开始构建数据产品和数据网格的自助服务平台，或者他们可能拥有现有的……"
   },
+  "a13d4b12660a6d8f8740b70d": {
+    "provider": "google",
+    "translated": "人工智能真正需要多少能量？"
+  },
   "a283a6bba32d8b38cbfff9a5": {
     "provider": "google",
     "translated": "用于通过 Cohere Transcribe 2 运行实时转录的 Web 应用程序"
@@ -1062,6 +1078,10 @@
   "a7328e708c5597e9184a4769": {
     "provider": "google",
     "translated": "利用工程进行自我提升"
+  },
+  "a73653a849a73ad982756a24": {
+    "provider": "google",
+    "translated": "Datasette 视频降临日历回顾"
   },
   "a75855a2c646b49dc31eaf28": {
     "provider": "google",
@@ -1702,6 +1722,10 @@
   "f98ee116a5358712971b1793": {
     "provider": "google",
     "translated": "关于 vulnpocalypse 有很多讨论，我没有太多补充，因为我不是安全人员，但我还没有看到太多关于密切相关的讨论（公平地说，不太严重的问题）......"
+  },
+  "f9afc2463d1888e653d00f28": {
+    "provider": "google",
+    "translated": "从 12 月 1 日到 25 日，我发布了一个每日简短视频，展示了我们在 2026 年期间添加到 Datasette 工具生态系统中的功能之一。我录制了其中 22 个视频，Alex Garcia 制作了……"
   },
   "f9eb099461386e575e12150d": {
     "provider": "google",
