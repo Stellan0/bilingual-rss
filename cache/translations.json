@@ -15,6 +15,10 @@
     "provider": "google",
     "translated": "另外：黄瓜视觉！"
   },
+  "018bbbb6feecd87294357e55": {
+    "provider": "google",
+    "translated": "2026 年LLM的状况：发生了什么变化，什么起作用了，下一步是什么"
+  },
   "01cee5bcebde89276eab34a1": {
     "provider": "google",
     "translated": "我受邀在 NeurIPS 2026 的机器学习新技术研讨会上发表演讲。"
@@ -1490,6 +1494,10 @@
   "d940ffb13e4743e08cd79978": {
     "provider": "google",
     "translated": "导入AI 484：半自主AI研究；谷歌的细胞LLM；和一封写给人工智能的情书"
+  },
+  "d942fc55156e8f160c120683": {
+    "provider": "google",
+    "translated": "2026 年人工智能亮点的（主要）技术回顾和我对 2027 年的预测"
   },
   "d94c362750fed708f60c8cea": {
     "provider": "google",
