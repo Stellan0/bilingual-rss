@@ -87,6 +87,10 @@
     "provider": "google",
     "translated": "2026 年 8 月 13 日上午 9 点至中午 12 点（CDT）/晚上 10 点至上午 12 点（新加坡标准时间）。与战术决策游戏的创建者 John Schmitt 合作的实时战术决策游戏。 TDG 是为美国海军陆战队开发的一种加速专业知识培训格式。施密特…"
   },
+  "0aa99e91cd3e9667e3d60427": {
+    "provider": "google",
+    "translated": "这是 2026 年的最后一天，两个独立的实验室正在赶制最后一个模型。 SpaceX Super Intelligence（他们今年早些时候从 SpaceXSI 更名，接受了“SI”的尴尬——这个名字在他们的……"
+  },
   "0ca64f5945ab671724fc19ae": {
     "provider": "google",
     "translated": "欢迎阅读《Import AI》，这是一份有关人工智能研究的时事通讯。 Import AI 在 arXiv、卡布奇诺和读者反馈上运行。如果您想支持此内容，请订阅。立即订阅 这是我周六发表的演讲……"
@@ -1142,6 +1146,10 @@
   "ad047889a1200d49fc01c756": {
     "provider": "google",
     "translated": "随着人工智能实验室证明了大量的 C 代码并改变了我们所知的数学，形式化方法突然变得非常热门。现在代理可以处理形式化中最困难的部分，每个人都在尝试......"
+  },
+  "ade19f7d9d0d78774603f0ec": {
+    "provider": "google",
+    "translated": "Grok 5 和 River-1-Base"
   },
   "aeb66de7f666ba0663386686": {
     "provider": "google",
